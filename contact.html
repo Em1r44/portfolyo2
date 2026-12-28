@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İletişim | Emir Bingöl</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="mexico-wave-bg" aria-hidden="true">
+    <svg class="mexico-wave-svg" viewBox="0 0 1600 900" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="mexicoRedGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#dc2626" stop-opacity="0.34" />
+          <stop offset="65%" stop-color="#991b1b" stop-opacity="0.12" />
+          <stop offset="100%" stop-color="#0e0d0e" stop-opacity="0" />
+        </linearGradient>
+      </defs>
+      <path class="wave-path wave-path--fill" d="M0,560 C240,390 420,690 720,490 C1020,290 1280,660 1600,450 L1600,900 L0,900 Z" />
+      <path class="wave-path wave-path--secondary" d="M0,470 C260,640 480,290 780,530 C1080,760 1320,340 1600,540" />
+      <path class="wave-path wave-path--primary" d="M0,540 C220,340 440,720 760,460 C1060,220 1320,690 1600,410" />
+    </svg>
+  </div>
+
+  <div class="page-shell">
+    <header class="navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-name">EMİR BİNGÖL</span>
+        <span class="brand-sub">BİLGİSAYAR MÜHENDİSLİĞİ 1. SINIF ÖĞRENCİSİ</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç">&#9776;</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="about.html">Hakkımda</a></li>
+        <li><a href="projects.html">Projelerim</a></li>
+        <li><a href="contact.html" class="nav-cta">Birlikte Çalışalım &rarr;</a></li>
+      </ul>
+    </header>
+
+    <main class="main-content">
+      <div class="section-header">
+        <div class="badge-top">&#9733; İLETİŞİM</div>
+        <h1 class="section-title">Birlikte <span>Çalışalım.</span></h1>
+      </div>
+
+      <div class="contact-grid">
+        <div class="info-card">
+          <h3>&#9733; İletişim Bilgileri</h3>
+          <p class="timeline-desc">
+            Yeni projeler, iş birlikleri veya sorularınız için yandaki formu doldurarak ya da
+            aşağıdaki bilgilerden bana doğrudan ulaşabilirsiniz.
+          </p>
+          <br>
+          <div class="timeline-item">
+            <div class="timeline-date">E-POSTA</div>
+            <div class="timeline-title">
+              <a href="mailto:emirbingol440@gmail.com" class="scroll-hint">emirbingol440@gmail.com</a>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">GITHUB</div>
+            <div class="timeline-title">
+              <a href="https://github.com/Em1r44" target="_blank" rel="noopener noreferrer" class="scroll-hint">github.com/Em1r44</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form info-card" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="fullName">Ad Soyad</label>
+            <input type="text" id="fullName" placeholder="Adınız ve soyadınız">
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-posta Adresi</label>
+            <input type="email" id="email" placeholder="ornek@domain.com">
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Konu</label>
+            <input type="text" id="subject" placeholder="Mesajınızın konusu">
+          </div>
+
+          <div class="form-group">
+            <label for="message">Mesajınız</label>
+            <textarea id="message" placeholder="Projenizden veya sorunuzdan kısaca bahsedin..."></textarea>
+          </div>
+
+          <div id="formFeedback" class="form-feedback"></div>
+
+          <button type="submit" class="pill-btn primary">Mesajı Gönder &rarr;</button>
+        </form>
+      </div>
+    </main>
+
+    <footer class="page-footer">
+      <span></span>
+      <a href="index.html" class="scroll-hint">Ana Sayfaya Dön &uarr;</a>
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projelerim | Emir Bingöl</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="mexico-wave-bg" aria-hidden="true">
+    <svg class="mexico-wave-svg" viewBox="0 0 1600 900" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="mexicoRedGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#dc2626" stop-opacity="0.34" />
+          <stop offset="65%" stop-color="#991b1b" stop-opacity="0.12" />
+          <stop offset="100%" stop-color="#0e0d0e" stop-opacity="0" />
+        </linearGradient>
+      </defs>
+      <path class="wave-path wave-path--fill" d="M0,560 C240,390 420,690 720,490 C1020,290 1280,660 1600,450 L1600,900 L0,900 Z" />
+      <path class="wave-path wave-path--secondary" d="M0,470 C260,640 480,290 780,530 C1080,760 1320,340 1600,540" />
+      <path class="wave-path wave-path--primary" d="M0,540 C220,340 440,720 760,460 C1060,220 1320,690 1600,410" />
+    </svg>
+  </div>
+
+  <div class="page-shell">
+    <header class="navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-name">EMİR BİNGÖL</span>
+        <span class="brand-sub">BİLGİSAYAR MÜHENDİSLİĞİ 1. SINIF ÖĞRENCİSİ</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç">&#9776;</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="about.html">Hakkımda</a></li>
+        <li><a href="projects.html" class="active">Projelerim</a></li>
+        <li><a href="contact.html" class="nav-cta">Birlikte Çalışalım &rarr;</a></li>
+      </ul>
+    </header>
+
+    <main class="main-content">
+      <div class="section-header">
+        <h1 class="section-title">Projelerim <span>&amp; Üretimler</span></h1>
+      </div>
+
+      <div class="filter-bar">
+        <button class="pill-btn primary filter-btn" data-filter="all">Tümü</button>
+        <button class="pill-btn filter-btn" data-filter="robotics">Robotik Kodlama</button>
+        <button class="pill-btn filter-btn" data-filter="python">Python</button>
+        <button class="pill-btn filter-btn" data-filter="web-edit">Web Düzenleme</button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-category="robotics">
+          <div class="project-body">
+            <span class="project-cat">Robotik Kodlama</span>
+            <h3>Hızlı Çizgi İzleyen Robot</h3>
+            <p>
+              Yüksek hızlı sensör okumaları ve PID kontrol mantığıyla pist üzerindeki çizgiyi
+              minimum sapmayla takip eden, yarışma odaklı otonom robot çalışması.
+            </p>
+            <a href="contact.html" class="pill-btn">Detay Sor &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="robotics">
+          <div class="project-body">
+            <span class="project-cat">Robotik Kodlama</span>
+            <h3>Çizgi İzleyen Robot</h3>
+            <p>
+              Kızılötesi sensör dizisi ve motor sürücü devresi kullanarak zemin üzerindeki rotayı
+              kararlı biçimde algılayıp yönlendiren temel otonom platform.
+            </p>
+            <a href="contact.html" class="pill-btn">Detay Sor &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="robotics">
+          <div class="project-body">
+            <span class="project-cat">Robotik Kodlama</span>
+            <h3>Engelden Kaçan Robot</h3>
+            <p>
+              Ultrasonik mesafe ölçümü sayesinde önündeki engelleri gerçek zamanlı tespit eden,
+              uygun manevra kararını vererek rotasına devam eden mobil robot projesi.
+            </p>
+            <a href="contact.html" class="pill-btn">Detay Sor &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="robotics">
+          <div class="project-body">
+            <span class="project-cat">Robotik Kodlama</span>
+            <h3>Arduino ile Radar Yapımı</h3>
+            <p>
+              Servo motor üzerine konumlandırılan mesafe sensörü ve arayüz entegrasyonu ile
+              çevredeki nesnelerin açı ve uzaklık verisini tarayan prototip sistem.
+            </p>
+            <a href="contact.html" class="pill-btn">Detay Sor &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="python">
+          <div class="project-body">
+            <span class="project-cat">Python</span>
+            <h3>Basit Hesap Makinesi</h3>
+            <p>
+              Kullanıcıdan alınan iki sayı üzerinde toplama, çıkarma, çarpma ve bölme işlemlerini
+              yapan; sıfıra bölme hatasını kontrol eden temel konsol uygulaması.
+            </p>
+            <a href="contact.html" class="pill-btn">Detay Sor &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="python">
+          <div class="project-body">
+            <span class="project-cat">Python</span>
+            <h3>Sayı Tahmin Oyunu</h3>
+            <p>
+              Bilgisayarın rastgele tuttuğu sayıyı kullanıcının en az denemeyle bulmaya çalıştığı,
+              yönlendirme mesajları ve deneme sayacı içeren eğlenceli mini oyun.
+            </p>
+            <a href="contact.html" class="pill-btn">Detay Sor &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="python">
+          <div class="project-body">
+            <span class="project-cat">Python</span>
+            <h3>Taş - Kağıt - Makas Oyunu</h3>
+            <p>
+              Kullanıcı ile bilgisayar arasında oynanan, random modülü ve koşul ifadeleriyle
+              kazananı belirleyip skor tutan klasik terminal oyunu.
+            </p>
+            <a href="contact.html" class="pill-btn">Detay Sor &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="python">
+          <div class="project-body">
+            <span class="project-cat">Python</span>
+            <h3>Rastgele Şifre Oluşturucu</h3>
+            <p>
+              Kullanıcının belirlediği uzunluğa göre harf, rakam ve özel karakterleri karıştırarak
+              güvenli ve rastgele parolalar üreten pratik Python betiği.
+            </p>
+            <a href="contact.html" class="pill-btn">Detay Sor &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="python">
+          <div class="project-body">
+            <span class="project-cat">Python</span>
+            <h3>Birim Dönüştürücü</h3>
+            <p>
+              Celsius-Fahrenheit sıcaklık ve kilometre-mil uzunluk değerlerini kullanıcı seçimine
+              göre hızlıca birbirine çeviren basit ve kullanışlı program.
+            </p>
+            <a href="contact.html" class="pill-btn">Detay Sor &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="web-edit">
+          <div class="project-body">
+            <span class="project-cat">Web Düzenleme</span>
+            <h3>Basit Web Sitesi Tasarlama</h3>
+            <a href="contact.html" class="pill-btn">Detay Sor &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer class="page-footer">
+      <span></span>
+      <a href="contact.html" class="scroll-hint">İletişime Geç &darr;</a>
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
